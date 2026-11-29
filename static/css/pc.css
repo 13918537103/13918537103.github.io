@@ -206,6 +206,30 @@
     .legal-section { box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05); }
     .legal-section p, .legal-section li { font-size: 13px; }
 
+    /* 课程销售落地页：浅色加大版 */
+    .hero-cta { background: #3b82f6; color: #ffffff; }
+    .hero-cta:hover { background: #2563eb; }
+    .sales-hero {
+        padding: 48px 24px 36px;
+        background: linear-gradient(135deg, rgba(59, 130, 246, 0.08) 0%, #ffffff 60%);
+    }
+    .sales-hero h2 { font-size: 32px; }
+    .sales-sub { font-size: 15px; }
+    .price-now { font-size: 44px; }
+    .cta-btn { background: #3b82f6; color: #ffffff; font-size: 16px; padding: 13px 44px; }
+    .cta-btn:hover { background: #2563eb; }
+    .sales-container { max-width: 1000px; }
+    .pain-grid { grid-template-columns: repeat(3, 1fr); }
+    .fit-grid { grid-template-columns: repeat(2, 1fr); }
+    .episode-grid { grid-template-columns: repeat(2, 1fr); }
+    .episode-row { box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05); }
+    .episode-num { background: rgba(59, 130, 246, 0.1); color: #2563eb; }
+    .offer-card { max-width: 680px; margin: 0 auto; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05); }
+    .case-mini-grid { grid-template-columns: repeat(3, 1fr); }
+    .case-mini { box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05); }
+    .pain-card { box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05); }
+    .faq-item { box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05); }
+
     /* 深色主题遗留硬编码色 → 浅色修正 */
     .notice-defense { color: #0369a1; background: #e0f2fe; border: 1px solid #bae6fd; }
     .notice-pending { color: #92400e; background: #fef3c7; border: 1px solid #fde68a; }

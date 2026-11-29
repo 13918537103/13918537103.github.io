@@ -188,6 +188,7 @@ function navChartOption(dates, series) {
 function renderTabBar(active) {
     const items = [
         { key: 'home', href: '/static/index.html', icon: '🏠', label: '首页' },
+        { key: 'course', href: '/static/course.html', icon: '🎓', label: '课程' },
         { key: 'strategy', href: '/static/strategy.html', icon: '🎯', label: '策略' },
         { key: 'compare', href: '/static/compare.html', icon: '⚖️', label: '对比' },
         { key: 'about', href: '/static/about.html', icon: '💡', label: '关于' },

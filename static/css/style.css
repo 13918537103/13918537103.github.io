@@ -1099,3 +1099,138 @@ body {
     font-size: 15px; font-weight: 600; color: var(--gold);
     text-decoration: none; word-break: break-all;
 }
+
+/* === 课程销售落地页 === */
+.hero-cta {
+    display: inline-flex; align-items: center; gap: 8px;
+    margin-top: 14px; padding: 10px 20px;
+    background: var(--gold); color: #0D0D1A;
+    font-size: 13px; font-weight: 700;
+    border-radius: 999px; text-decoration: none;
+}
+.hero-cta span { font-weight: 600; font-size: 12px; }
+.hero-cta:hover { background: var(--gold-light); }
+
+.sales-hero {
+    text-align: center;
+    padding: 28px 16px 22px;
+    background: linear-gradient(180deg, rgba(197, 165, 90, 0.12) 0%, transparent 100%);
+    border-bottom: 1px solid var(--border);
+}
+.sales-badge {
+    display: inline-block; font-size: 11px; color: var(--gold);
+    border: 1px solid var(--gold-dark); border-radius: 999px;
+    padding: 3px 12px; margin-bottom: 12px;
+}
+.sales-hero h2 { font-size: 22px; color: var(--text-primary); line-height: 1.45; }
+.sales-hero h2 em { color: var(--gold); font-style: normal; }
+.sales-sub { font-size: 13px; color: var(--text-secondary); margin-top: 8px; }
+.price-line { margin: 16px 0 4px; }
+.price-anchor { font-size: 13px; color: var(--text-muted); text-decoration: line-through; margin-right: 10px; }
+.price-now { font-size: 36px; font-weight: 800; color: var(--gold); }
+.price-now small { font-size: 15px; font-weight: 700; }
+.price-note { font-size: 11px; color: var(--text-muted); margin-top: 4px; }
+.cta-btn {
+    display: inline-block; margin-top: 14px;
+    background: var(--gold); color: #0D0D1A;
+    font-weight: 700; font-size: 15px;
+    padding: 12px 34px; border-radius: 999px; text-decoration: none;
+}
+.cta-btn:hover { background: var(--gold-light); }
+.cta-sub { font-size: 11px; color: var(--text-muted); margin-top: 8px; }
+.cta-sub a { color: var(--gold); }
+.trust-chips { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin-top: 14px; }
+.trust-chips span {
+    font-size: 11px; color: var(--text-secondary);
+    background: var(--bg-card); border: 1px solid var(--border);
+    border-radius: 999px; padding: 3px 10px;
+}
+
+.pain-grid, .fit-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+.pain-card {
+    background: var(--bg-card); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 14px;
+}
+.pain-card h4 { font-size: 13px; color: var(--text-primary); margin-bottom: 4px; }
+.pain-card p { font-size: 12px; color: var(--text-secondary); }
+.pain-card.no { border-style: dashed; }
+.pain-card.no h4 { color: var(--text-muted); }
+
+.course-part-title {
+    display: flex; align-items: center; gap: 8px;
+    font-size: 14px; font-weight: 700; color: var(--gold);
+    margin: 16px 0 8px;
+}
+.part-tag {
+    font-size: 10px; font-weight: 600; color: var(--text-secondary);
+    border: 1px solid var(--border); border-radius: 999px; padding: 2px 8px;
+}
+.episode-grid { display: grid; grid-template-columns: 1fr; gap: 8px; }
+.episode-row {
+    display: flex; gap: 10px; align-items: flex-start;
+    background: var(--bg-card); border: 1px solid var(--border);
+    border-radius: 10px; padding: 10px 12px;
+}
+.episode-num {
+    flex: 0 0 26px; height: 26px; border-radius: 50%;
+    background: rgba(197, 165, 90, 0.15); color: var(--gold);
+    font-size: 12px; font-weight: 700;
+    display: flex; align-items: center; justify-content: center;
+}
+.episode-body h4 { font-size: 13px; color: var(--text-primary); }
+.episode-body p { font-size: 11px; color: var(--text-secondary); margin-top: 2px; }
+.episode-case {
+    display: inline-block; font-size: 10px; color: var(--gold);
+    border: 1px solid var(--gold-dark); border-radius: 4px;
+    padding: 0 5px; margin-left: 6px; vertical-align: 1px;
+}
+
+.offer-card {
+    background: var(--bg-card); border: 1px solid var(--gold-dark);
+    border-radius: var(--radius); padding: 18px 16px;
+}
+.offer-row {
+    display: flex; justify-content: space-between; gap: 12px;
+    font-size: 12px; padding: 7px 0;
+    border-bottom: 1px dashed var(--border);
+}
+.offer-row span { color: var(--text-secondary); }
+.offer-row b { color: var(--text-muted); text-decoration: line-through; font-weight: 400; }
+.offer-row.included b { color: var(--green); text-decoration: none; font-weight: 600; }
+.offer-total { display: flex; justify-content: space-between; align-items: baseline; margin-top: 14px; }
+.offer-total .t-label { font-size: 13px; color: var(--text-secondary); }
+.offer-total .t-anchor { font-size: 12px; color: var(--text-muted); text-decoration: line-through; }
+.offer-price { text-align: center; margin-top: 10px; }
+.offer-price .price-now { font-size: 40px; }
+.compliance-note {
+    font-size: 11px; color: var(--text-muted); line-height: 1.7;
+    background: var(--bg-card); border: 1px solid var(--border);
+    border-radius: 10px; padding: 10px 12px; margin-top: 12px;
+}
+
+.case-mini-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+.case-mini {
+    display: block; text-decoration: none;
+    background: var(--bg-card); border: 1px solid var(--border);
+    border-left: 3px solid var(--sc-color, var(--gold));
+    border-radius: 10px; padding: 12px 14px;
+}
+.case-mini h4 { font-size: 13px; color: var(--sc-color, var(--gold)); margin-bottom: 6px; }
+.case-mini .cm-stats { display: flex; gap: 14px; font-size: 11px; color: var(--text-secondary); }
+.case-mini .cm-stats b { color: var(--text-primary); font-weight: 600; }
+.case-mini .cm-link { font-size: 11px; color: var(--text-muted); margin-top: 6px; }
+
+.faq-item {
+    background: var(--bg-card); border: 1px solid var(--border);
+    border-radius: 10px; margin-bottom: 8px;
+}
+.faq-item summary {
+    cursor: pointer; padding: 12px 14px;
+    font-size: 13px; font-weight: 600; color: var(--text-primary);
+    list-style: none;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::before { content: 'Q. '; color: var(--gold); }
+.faq-item[open] summary { border-bottom: 1px solid var(--border); }
+.faq-a { padding: 10px 14px; font-size: 12px; color: var(--text-secondary); line-height: 1.7; }
+.faq-a a { color: var(--gold); }
