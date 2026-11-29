@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-27",
+  "factor_date": "2026-11-26",
+  "holdings": [
+    {
+      "stock": "511880.SS",
+      "name": "银华货币ETF-A",
+      "weight": 1.0,
+      "buy_price": 101.015,
+      "sell_date": ""
+    }
+  ],
+  "n_screened": 1,
+  "state": "防守",
+  "defensive": true,
+  "summary": "银华货币ETF-A"
+}

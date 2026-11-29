@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>净值研究 · 小哆说量化</title>
+    <script>
+    // 旧页面兼容：跳转到策略详情-净值tab
+    const s = new URLSearchParams(location.search).get('s') || 'etf_rotation';
+    location.replace(`/static/strategy.html?s=${s}&tab=nav`);
+    </script>
+</head>
+<body></body>
+</html>
