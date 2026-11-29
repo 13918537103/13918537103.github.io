@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T17:55:34",
+  "generated_at": "2026-11-29T18:35:19",
   "strategies": [
     {
       "id": "etf_rotation",
@@ -9,7 +9,7 @@
       "tagline": "103只ETF池 · 动量排名top3 · 宽度风控",
       "cadence": "每日收盘信号，次日执行",
       "state": "防守",
-      "signal_date": "2026-11-27",
+      "signal_date": "2026-11-30",
       "summary": "银华货币ETF-A",
       "start_date": "2015-01-05",
       "end_date": "2026-11-26",
