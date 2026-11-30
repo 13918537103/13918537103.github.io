@@ -1,18 +1,18 @@
 {
-  "total_return": 11.0731,
-  "ann_return": 0.2325,
-  "sharpe": 1.019,
-  "win_rate": 0.5388,
+  "total_return": 11.5899,
+  "ann_return": 0.2367,
+  "sharpe": 1.036,
+  "win_rate": 0.539,
   "max_drawdown": 0.4607,
   "max_drawdown_recovery_days": 1673,
   "avg_drawdown": 0.042,
   "avg_recovery_days": 45.0,
   "current_drawdown": 0.1455,
-  "current_drawdown_days": 157,
+  "current_drawdown_days": 158,
   "drawdown_status": "修复中",
-  "n_days": 2884,
+  "n_days": 2885,
   "n_universe": 95,
   "universe_label": "95只ETF",
   "start_date": "2015-01-05",
-  "end_date": "2026-11-26"
+  "end_date": "2026-11-27"
 }

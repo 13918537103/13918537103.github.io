@@ -1,59 +1,69 @@
 [
   {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "return": null,
     "holdings": [
-      "银华货币ETF-A"
+      "华夏上证50ETF",
+      "汇添富纳斯达克生物科技ETF(QDII)",
+      "现金"
+    ],
+    "n_holdings": 3
+  },
+  {
+    "date": "2026-11-30",
+    "return": 0.0,
+    "holdings": [
+      "现金"
     ],
     "n_holdings": 1
   },
   {
     "date": "2026-11-27",
-    "return": null,
+    "return": 0.0,
     "holdings": [
-      "银华货币ETF-A"
+      "现金"
     ],
     "n_holdings": 1
   },
   {
     "date": "2026-11-26",
-    "return": 9.9e-05,
+    "return": 0.0,
     "holdings": [
-      "银华货币ETF-A"
+      "现金"
     ],
     "n_holdings": 1
   },
   {
     "date": "2026-11-25",
-    "return": 8.9e-05,
+    "return": 0.0,
     "holdings": [
-      "银华货币ETF-A"
+      "现金"
     ],
     "n_holdings": 1
   },
   {
     "date": "2026-11-24",
-    "return": 6.9e-05,
+    "return": 0.0,
     "holdings": [
-      "银华货币ETF-A"
+      "现金"
     ],
     "n_holdings": 1
   },
   {
     "date": "2026-11-23",
-    "return": -2e-05,
+    "return": 0.0,
     "holdings": [
-      "银华货币ETF-A"
+      "现金"
     ],
     "n_holdings": 1
   },
   {
     "date": "2026-11-20",
-    "return": 0.00475,
+    "return": 0.004761,
     "holdings": [
       "工银瑞信印度市场(QDII-LOF-FOF)-CNY",
       "华泰柏瑞中证红利低波动ETF",
-      "银华货币ETF-A"
+      "现金"
     ],
     "n_holdings": 3
   },
@@ -63,7 +73,7 @@
     "holdings": [
       "工银瑞信印度市场(QDII-LOF-FOF)-CNY",
       "景顺长城恒生消费ETF(QDII)",
-      "银华货币ETF-A"
+      "现金"
     ],
     "n_holdings": 3
   },
@@ -159,27 +169,27 @@
   },
   {
     "date": "2026-11-05",
-    "return": 0.000208,
+    "return": 0.0,
     "holdings": [
-      "银华货币ETF-A"
+      "现金"
     ],
     "n_holdings": 1
   },
   {
     "date": "2026-11-04",
-    "return": -0.005763,
+    "return": -0.005728,
     "holdings": [
       "汇添富中证主要消费ETF",
       "华泰柏瑞上证红利ETF",
-      "银华货币ETF-A"
+      "现金"
     ],
     "n_holdings": 3
   },
   {
     "date": "2026-11-03",
-    "return": -2e-05,
+    "return": 0.0,
     "holdings": [
-      "银华货币ETF-A"
+      "现金"
     ],
     "n_holdings": 1
   },
@@ -205,11 +215,11 @@
   },
   {
     "date": "2026-10-29",
-    "return": 0.001457,
+    "return": 0.001407,
     "holdings": [
       "南方原油(QDII-LOF-FOF)-A",
       "景顺长城标普消费精选ETF(QDII)",
-      "银华货币ETF-A"
+      "现金"
     ],
     "n_holdings": 3
   },
@@ -225,21 +235,21 @@
   },
   {
     "date": "2026-10-27",
-    "return": 0.009183,
+    "return": 0.00918,
     "holdings": [
       "景顺长城标普消费精选ETF(QDII)",
       "南方原油(QDII-LOF-FOF)-A",
-      "银华货币ETF-A"
+      "现金"
     ],
     "n_holdings": 3
   },
   {
     "date": "2026-10-26",
-    "return": 0.008926,
+    "return": 0.008923,
     "holdings": [
       "景顺长城标普消费精选ETF(QDII)",
       "嘉实标普石油天然气勘探及生产精选行业ETF(QDII)",
-      "银华货币ETF-A"
+      "现金"
     ],
     "n_holdings": 3
   },
@@ -255,10 +265,10 @@
   },
   {
     "date": "2026-10-22",
-    "return": -0.002894,
+    "return": -0.003036,
     "holdings": [
       "景顺长城标普消费精选ETF(QDII)",
-      "银华货币ETF-A"
+      "现金"
     ],
     "n_holdings": 2
   },
@@ -269,16 +279,6 @@
       "景顺长城纳斯达克科技市值加权ETF(QDII)",
       "景顺长城标普消费精选ETF(QDII)",
       "国泰纳斯达克100ETF(QDII)"
-    ],
-    "n_holdings": 3
-  },
-  {
-    "date": "2026-10-20",
-    "return": -0.002187,
-    "holdings": [
-      "南方原油(QDII-LOF-FOF)-A",
-      "华泰柏瑞中证红利低波动ETF",
-      "银华货币ETF-A"
     ],
     "n_holdings": 3
   }

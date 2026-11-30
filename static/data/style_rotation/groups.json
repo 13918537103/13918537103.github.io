@@ -1,41 +1,41 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-11-30",
   "groups": [
     {
       "key": "dvL_volL_mvL",
       "label": "低股息·低波动·小市值",
-      "nav": 129.705855,
-      "momentum": -0.7535,
-      "daily_return": 0.051056,
-      "n_members": 589,
+      "nav": 133.108238,
+      "momentum": -0.6004,
+      "daily_return": 0.026232,
+      "n_members": 592,
       "candidate": true,
       "core": false,
       "holding": false,
       "members": [
         {
-          "code": "600365.SS",
-          "name": "ST通葡",
-          "purity": 0.9241
-        },
-        {
           "code": "600080.SS",
           "name": "金花股份",
-          "purity": 0.9111
+          "purity": 0.9074
+        },
+        {
+          "code": "600543.SS",
+          "name": "莫高股份",
+          "purity": 0.9061
         },
         {
           "code": "600439.SS",
           "name": "瑞贝卡",
-          "purity": 0.9008
+          "purity": 0.8968
         }
       ]
     },
     {
       "key": "dvL_volL_mvH",
       "label": "低股息·低波动·大市值",
-      "nav": 1.076346,
-      "momentum": -0.0488,
-      "daily_return": 0.022294,
-      "n_members": 347,
+      "nav": 1.071885,
+      "momentum": -0.0025,
+      "daily_return": -0.004145,
+      "n_members": 330,
       "candidate": false,
       "core": false,
       "holding": false,
@@ -43,27 +43,27 @@
         {
           "code": "600010.SS",
           "name": "包钢股份",
-          "purity": 0.9272
+          "purity": 0.9255
         },
         {
           "code": "600221.SS",
           "name": "海航控股",
-          "purity": 0.9118
+          "purity": 0.9104
         },
         {
           "code": "600688.SS",
           "name": "上海石化",
-          "purity": 0.9063
+          "purity": 0.9044
         }
       ]
     },
     {
       "key": "dvL_volH_mvL",
       "label": "低股息·高波动·小市值",
-      "nav": 1.675552,
-      "momentum": -0.3839,
-      "daily_return": 0.092038,
-      "n_members": 897,
+      "nav": 1.753,
+      "momentum": -0.1412,
+      "daily_return": 0.046222,
+      "n_members": 890,
       "candidate": false,
       "core": false,
       "holding": false,
@@ -71,27 +71,27 @@
         {
           "code": "301030.SZ",
           "name": "仕净科技",
-          "purity": 0.9441
+          "purity": 0.9436
         },
         {
           "code": "688066.SS",
           "name": "航天宏图",
-          "purity": 0.9432
+          "purity": 0.9387
         },
         {
           "code": "600180.SS",
           "name": "瑞茂通",
-          "purity": 0.9363
+          "purity": 0.9362
         }
       ]
     },
     {
       "key": "dvL_volH_mvH",
       "label": "低股息·高波动·大市值",
-      "nav": 0.360274,
-      "momentum": -0.6967,
-      "daily_return": 0.188699,
-      "n_members": 744,
+      "nav": 0.393642,
+      "momentum": -0.4534,
+      "daily_return": 0.092618,
+      "n_members": 766,
       "candidate": false,
       "core": false,
       "holding": false,
@@ -99,27 +99,27 @@
         {
           "code": "688347.SS",
           "name": "华虹公司",
-          "purity": 0.9394
+          "purity": 0.9373
         },
         {
           "code": "688802.SS",
           "name": "沐曦股份-U",
-          "purity": 0.9373
+          "purity": 0.9362
         },
         {
           "code": "688702.SS",
           "name": "盛科通信-U",
-          "purity": 0.9317
+          "purity": 0.9339
         }
       ]
     },
     {
       "key": "dvH_volL_mvL",
       "label": "高股息·低波动·小市值",
-      "nav": 283.360568,
-      "momentum": -0.6957,
-      "daily_return": 0.036881,
-      "n_members": 623,
+      "nav": 287.543429,
+      "momentum": -0.568,
+      "daily_return": 0.014762,
+      "n_members": 634,
       "candidate": true,
       "core": true,
       "holding": false,
@@ -127,55 +127,55 @@
         {
           "code": "002763.SZ",
           "name": "汇洁股份",
-          "purity": 0.9138
+          "purity": 0.9179
         },
         {
           "code": "002661.SZ",
           "name": "克明食品",
-          "purity": 0.9127
+          "purity": 0.9137
         },
         {
-          "code": "003008.SZ",
-          "name": "开普检测",
-          "purity": 0.9032
+          "code": "002404.SZ",
+          "name": "嘉欣丝绸",
+          "purity": 0.9007
         }
       ]
     },
     {
       "key": "dvH_volL_mvH",
       "label": "高股息·低波动·大市值",
-      "nav": 9.621433,
-      "momentum": 0.1066,
-      "daily_return": -0.014639,
-      "n_members": 1018,
+      "nav": 9.564195,
+      "momentum": 0.0072,
+      "daily_return": -0.005949,
+      "n_members": 1022,
       "candidate": true,
       "core": false,
-      "holding": true,
+      "holding": false,
       "members": [
         {
           "code": "000651.SZ",
           "name": "格力电器",
-          "purity": 0.9927
+          "purity": 0.9921
         },
         {
           "code": "000858.SZ",
           "name": "五 粮 液",
-          "purity": 0.9907
+          "purity": 0.9902
         },
         {
           "code": "601668.SS",
           "name": "中国建筑",
-          "purity": 0.9867
+          "purity": 0.9858
         }
       ]
     },
     {
       "key": "dvH_volH_mvL",
       "label": "高股息·高波动·小市值",
-      "nav": 1.510897,
-      "momentum": -0.7505,
-      "daily_return": 0.090875,
-      "n_members": 468,
+      "nav": 1.586563,
+      "momentum": -0.5445,
+      "daily_return": 0.050081,
+      "n_members": 462,
       "candidate": false,
       "core": false,
       "holding": false,
@@ -183,27 +183,27 @@
         {
           "code": "688517.SS",
           "name": "金冠电气",
-          "purity": 0.903
+          "purity": 0.892
         },
         {
           "code": "688013.SS",
           "name": "天臣医疗",
-          "purity": 0.8766
+          "purity": 0.8768
         },
         {
-          "code": "301331.SZ",
-          "name": "恩威医药",
-          "purity": 0.8675
+          "code": "002088.SZ",
+          "name": "鲁阳节能",
+          "purity": 0.8519
         }
       ]
     },
     {
       "key": "dvH_volH_mvH",
       "label": "高股息·高波动·大市值",
-      "nav": 0.370409,
-      "momentum": 0.2088,
-      "daily_return": 0.114023,
-      "n_members": 467,
+      "nav": 0.381538,
+      "momentum": 2.9273,
+      "daily_return": 0.030045,
+      "n_members": 459,
       "candidate": false,
       "core": false,
       "holding": false,
@@ -211,17 +211,17 @@
         {
           "code": "300476.SZ",
           "name": "胜宏科技",
-          "purity": 0.8805
+          "purity": 0.8791
         },
         {
           "code": "601138.SS",
           "name": "工业富联",
-          "purity": 0.8805
+          "purity": 0.8766
         },
         {
-          "code": "002938.SZ",
-          "name": "鹏鼎控股",
-          "purity": 0.8664
+          "code": "000700.SZ",
+          "name": "模塑科技",
+          "purity": 0.8666
         }
       ]
     }
@@ -11795,6 +11795,10 @@
       {
         "date": "2026-11-27",
         "nav": 0.370409
+      },
+      {
+        "date": "2026-11-30",
+        "nav": 0.381538
       }
     ],
     "dvH_volH_mvL": [
@@ -23365,6 +23369,10 @@
       {
         "date": "2026-11-27",
         "nav": 1.510897
+      },
+      {
+        "date": "2026-11-30",
+        "nav": 1.586563
       }
     ],
     "dvH_volL_mvH": [
@@ -34935,6 +34943,10 @@
       {
         "date": "2026-11-27",
         "nav": 9.621433
+      },
+      {
+        "date": "2026-11-30",
+        "nav": 9.564195
       }
     ],
     "dvH_volL_mvL": [
@@ -46505,6 +46517,10 @@
       {
         "date": "2026-11-27",
         "nav": 283.360568
+      },
+      {
+        "date": "2026-11-30",
+        "nav": 287.543429
       }
     ],
     "dvL_volH_mvH": [
@@ -58075,6 +58091,10 @@
       {
         "date": "2026-11-27",
         "nav": 0.360274
+      },
+      {
+        "date": "2026-11-30",
+        "nav": 0.393642
       }
     ],
     "dvL_volH_mvL": [
@@ -69645,6 +69665,10 @@
       {
         "date": "2026-11-27",
         "nav": 1.675552
+      },
+      {
+        "date": "2026-11-30",
+        "nav": 1.753
       }
     ],
     "dvL_volL_mvH": [
@@ -81215,6 +81239,10 @@
       {
         "date": "2026-11-27",
         "nav": 1.076346
+      },
+      {
+        "date": "2026-11-30",
+        "nav": 1.071885
       }
     ],
     "dvL_volL_mvL": [
@@ -92785,6 +92813,10 @@
       {
         "date": "2026-11-27",
         "nav": 129.705855
+      },
+      {
+        "date": "2026-11-30",
+        "nav": 133.108238
       }
     ]
   },

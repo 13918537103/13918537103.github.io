@@ -1,56 +1,56 @@
 {
-  "date": "2026-11-30",
-  "factor_date": "2026-11-27",
+  "date": "2026-12-01",
+  "factor_date": "2026-11-30",
   "holdings": [
     {
       "stock": "512040.SS",
       "name": "富国中证价值ETF",
       "weight": 0.3333,
       "buy_price": null,
-      "sell_date": "2026-12-01",
+      "sell_date": "2026-12-02",
       "rank": 1,
-      "factor_value": 5.7481
+      "factor_value": 5.8345
+    },
+    {
+      "stock": "512800.SS",
+      "name": "华宝中证银行ETF",
+      "weight": 0.3333,
+      "buy_price": null,
+      "sell_date": "2026-12-02",
+      "rank": 2,
+      "factor_value": 5.7587
     },
     {
       "stock": "159981.SZ",
       "name": "建信易盛郑商所能源化工期货ETF",
       "weight": 0.3333,
       "buy_price": null,
-      "sell_date": "2026-12-01",
-      "rank": 2,
-      "factor_value": 5.3504
-    },
-    {
-      "stock": "510880.SS",
-      "name": "华泰柏瑞上证红利ETF",
-      "weight": 0.3333,
-      "buy_price": null,
-      "sell_date": "2026-12-01",
+      "sell_date": "2026-12-02",
       "rank": 3,
-      "factor_value": 4.6371
+      "factor_value": 5.7124
     }
   ],
   "prev_holdings": [
     {
-      "stock": "159981.SZ",
-      "name": "建信易盛郑商所能源化工期货ETF",
-      "sell_date": "2026-11-27",
-      "sell_price": 1.78,
-      "return": 0.011939
-    },
-    {
       "stock": "512040.SS",
       "name": "富国中证价值ETF",
-      "sell_date": "2026-11-27",
-      "sell_price": 1.161,
-      "return": -0.009386
+      "sell_date": "2026-12-01",
+      "sell_price": null,
+      "return": null
+    },
+    {
+      "stock": "159981.SZ",
+      "name": "建信易盛郑商所能源化工期货ETF",
+      "sell_date": "2026-12-01",
+      "sell_price": null,
+      "return": null
     },
     {
       "stock": "510880.SS",
       "name": "华泰柏瑞上证红利ETF",
-      "sell_date": "2026-11-27",
-      "sell_price": 3.402,
-      "return": 0.006211
+      "sell_date": "2026-12-01",
+      "sell_price": null,
+      "return": null
     }
   ],
   "n_screened": 95,
