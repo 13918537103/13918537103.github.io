@@ -1,4 +1,4 @@
-/* 小哆说量化 — PC桌面布局（≥900px自动启用）
+/* Xiaoduo Quant Academy — PC layout (auto-enabled ≥900px)
  * 设计语言参照 quant_research QuantLab：浅灰底 + 白色圆角卡片 + 深色侧边栏 + 蓝色accent
  * 移动端（<900px）不受影响，保持金融金深色主题
  */
@@ -41,7 +41,7 @@
         border-right: 1px solid #1e293b;
     }
     .tab-bar::before {
-        content: '🐾 小哆说量化';
+        content: '🐾 Xiaoduo Academy';
         display: block;
         font-size: 18px;
         font-weight: 700;
@@ -193,7 +193,7 @@
 
     /* 侧边栏底部定位说明 */
     .tab-bar::after {
-        content: '量化课程培训 · 策略仅供教学参考';
+        content: 'Educational courses only. No trading signals or advice.';
         position: absolute;
         bottom: 16px; left: 20px; right: 20px;
         font-size: 11px; color: #64748b; line-height: 1.5;
