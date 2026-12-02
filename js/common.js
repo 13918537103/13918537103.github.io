@@ -1,8 +1,8 @@
 /* Xiaoduo Quant Academy — shared utilities */
 
-// Paste your Creem checkout URL here once the product is created.
-// While empty, enroll buttons fall back to email enrollment.
-const CREEM_CHECKOUT_URL = '';
+// Creem checkout URL. Currently TEST mode — replace with the LIVE URL
+// (no /test/ in path) after the account passes review and product is promoted.
+const CREEM_CHECKOUT_URL = 'https://www.creem.io/test/payment/prod_5yKOuGpbozKMs1ih9jk35o';
 const SUPPORT_EMAIL = 'kawayi32@gmail.com';
 
 function renderTabBar(active) {
