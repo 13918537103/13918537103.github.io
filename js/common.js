@@ -22,7 +22,7 @@ function renderTabBar(active) {
 
 function initEnrollButtons() {
     const subject = encodeURIComponent('Course Enrollment: Quantitative Investing Foundations ($129)');
-    const body = encodeURIComponent('Hi, I would like to enroll in the Quantitative Investing Foundations course (15 lessons, $129).\nPlease send me checkout and access details.\n\nMy name:\nBackground (coding / finance):');
+    const body = encodeURIComponent('Hi, I would like to enroll in the Quantitative Investing Foundations course (10 lessons, $129).\nPlease send me checkout and access details.\n\nMy name:\nBackground (coding / finance):');
     document.querySelectorAll('.enroll-btn').forEach(a => {
         a.href = CREEM_CHECKOUT_URL || `mailto:${SUPPORT_EMAIL}?subject=${subject}&body=${body}`;
     });
