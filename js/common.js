@@ -3,7 +3,7 @@
 // Creem checkout URL. Currently TEST mode — replace with the LIVE URL
 // (no /test/ in path) after the account passes review and product is promoted.
 const CREEM_CHECKOUT_URL = 'https://www.creem.io/test/payment/prod_5yKOuGpbozKMs1ih9jk35o';
-const SUPPORT_EMAIL = 'kawayi32@gmail.com';
+const SUPPORT_EMAIL = 'chenqi@xiaoduoquant.cn';
 
 function renderTabBar(active) {
     const items = [
